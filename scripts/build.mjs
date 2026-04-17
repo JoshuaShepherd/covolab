@@ -9,9 +9,8 @@ const publicDir = path.join(root, "public");
 const staticDir = path.join(root, "static");
 
 const PAGES = [
-  ["index.html", "covolab_marketing_landing/code.html"],
+  ["index.html", "home_page/code.html"],
   ["landing-aventine.html", "covolab_marketing_landing_aventine/code.html"],
-  ["co-vocational.html", "home_page/code.html"],
   ["how-it-works.html", "how_it_works_covolab/code.html"],
   ["learning-path.html", "learning_path_covolab/code.html"],
   ["module-1-foundations.html", "module_1_overview_foundations/code.html"],

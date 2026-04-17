@@ -3,8 +3,7 @@
     {
       title: "Marketing",
       links: [
-        { href: "/", label: "CovoLab — Home" },
-        { href: "/co-vocational.html", label: "CoVocational story" },
+        { href: "/", label: "CoVocational — Home" },
         { href: "/landing-aventine.html", label: "Aventine variant landing" },
       ],
     },
@@ -93,11 +92,11 @@
 
     var h2 = document.createElement("h2");
     h2.id = "covolab-site-nav-title";
-    h2.textContent = "CovoLab pages";
+    h2.textContent = "Site pages";
 
     var sub = document.createElement("p");
     sub.textContent =
-      "All static screens from the design export, grouped for browsing.";
+      "CoVocational and CovoLab screens from the design export, grouped for browsing.";
 
     dialog.appendChild(h2);
     dialog.appendChild(sub);
