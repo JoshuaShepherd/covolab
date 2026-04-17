@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Module 1 Overview - CovoLab</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "primary-fixed-dim": "#c3c0ff",
+                            "on-primary-fixed": "#100069",
+                            "on-secondary-fixed-variant": "#005049",
+                            "on-error": "#ffffff",
+                            "primary-container": "#4338ca",
+                            "outline-variant": "#c7c4d7",
+                            "inverse-primary": "#c3c0ff",
+                            "on-tertiary-container": "#bebfff",
+                            "surface-variant": "#dae2fd",
+                            "on-primary": "#ffffff",
+                            "surface-container": "#eaedff",
+                            "tertiary-fixed": "#e1e0ff",
+                            "tertiary": "#1f1ab3",
+                            "on-tertiary-fixed": "#07006c",
+                            "secondary-fixed-dim": "#6bd8cb",
+                            "surface-container-highest": "#dae2fd",
+                            "inverse-on-surface": "#eef0ff",
+                            "surface-bright": "#faf8ff",
+                            "on-error-container": "#93000a",
+                            "on-background": "#131b2e",
+                            "secondary-container": "#86f2e4",
+                            "error-container": "#ffdad6",
+                            "inverse-surface": "#283044",
+                            "tertiary-container": "#3b3bc9",
+                            "secondary-fixed": "#89f5e7",
+                            "on-surface-variant": "#464554",
+                            "outline": "#777586",
+                            "on-secondary-container": "#006f66",
+                            "primary": "#2a14b4",
+                            "error": "#ba1a1a",
+                            "on-tertiary-fixed-variant": "#2f2ebe",
+                            "on-primary-fixed-variant": "#372abf",
+                            "surface-container-low": "#f2f3ff",
+                            "tertiary-fixed-dim": "#c0c1ff",
+                            "on-secondary-fixed": "#00201d",
+                            "background": "#faf8ff",
+                            "on-tertiary": "#ffffff",
+                            "surface-tint": "#5148d7",
+                            "surface-container-high": "#e2e7ff",
+                            "surface": "#faf8ff",
+                            "secondary": "#006a61",
+                            "on-surface": "#131b2e",
+                            "primary-fixed": "#e3dfff",
+                            "on-secondary": "#ffffff",
+                            "surface-dim": "#d2d9f4",
+                            "surface-container-lowest": "#ffffff",
+                            "on-primary-container": "#c1beff"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                            "headline": ["Manrope"],
+                            "body": ["Inter"],
+                            "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="bg-[#faf8ff] dark:bg-slate-950 backdrop-blur-md bg-opacity-80 docked full-width top-0 sticky z-50 no-border bg-surface-container-low shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<!-- Brand -->
+<div class="flex items-center gap-8">
+<a class="text-2xl font-bold tracking-tight text-indigo-700 dark:text-indigo-400 font-headline" href="#">
+                    CovoLab
+                </a>
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-manrope text-sm font-semibold tracking-tight transition-all duration-200 hover:opacity-80 scale-95 active:duration-75 text-indigo-700 dark:text-indigo-400 border-b-2 border-indigo-700 dark:border-indigo-400 pb-1" href="#">Modules</a>
+<a class="font-manrope text-sm font-semibold tracking-tight transition-all duration-200 hover:opacity-80 scale-95 active:duration-75 text-slate-600 dark:text-slate-400 hover:text-indigo-600" href="#">Resources</a>
+<a class="font-manrope text-sm font-semibold tracking-tight transition-all duration-200 hover:opacity-80 scale-95 active:duration-75 text-slate-600 dark:text-slate-400 hover:text-indigo-600" href="#">Community</a>
+</nav>
+</div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-4 text-indigo-700 dark:text-indigo-400">
+<button class="p-2 transition-all duration-200 hover:opacity-80 scale-95 active:duration-75 rounded-full hover:bg-surface-container-highest">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 transition-all duration-200 hover:opacity-80 scale-95 active:duration-75 rounded-full hover:bg-surface-container-highest">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden ml-2 border border-outline-variant/20">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="close-up portrait of a professional male user with a neutral expression in natural soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNQD7v89vPNCG56NCjE9TWSq9WDtMXYwxItRjT3_8Q6H_gyj-1Wo1Gx9AZkPgmgkF19-GUDgeCJWqN01dnvW_P2E9DHxzuBeeQKs0x_OGD01yWs2mT10kYf1x9171wWdO1fFhEf328u1-GA4JAGOplARN7U5zahEHDPGS5nBS8ekhzWgYsWXDtiIy-_nFi98XQLu4oQbjNhPofypKud8f1hM00crUEmFKhiFrfDjX63h2EOLdPpW6weMnLE_WAgGOYX6edist1LvU"/>
+</div>
+</div>
+</div>
+</header>
+<div class="flex flex-1 max-w-screen-2xl w-full mx-auto">
+<!-- SideNavBar -->
+<aside class="bg-[#f2f3ff] dark:bg-slate-900 h-[calc(100vh-73px)] w-64 border-r-0 tonal-shift using surface-container-low flat hidden lg:flex flex-col py-8 space-y-4 sticky top-[73px]">
+<div class="px-6 mb-4">
+<p class="font-manrope font-bold text-indigo-900 dark:text-indigo-100 text-lg">Module 01</p>
+<p class="text-xs text-on-surface-variant mt-1 font-body">Church Planting Basics</p>
+</div>
+<nav class="flex-1 flex flex-col gap-1 pr-4">
+<a class="flex items-center gap-3 px-6 py-3 font-inter text-sm font-medium hover:translate-x-1 transition-transform click-feedback-subtle text-indigo-700 dark:text-indigo-300 font-bold bg-white dark:bg-slate-800 rounded-r-full" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+                    Overview
+                </a>
+<a class="flex items-center gap-3 px-6 py-3 font-inter text-sm font-medium hover:translate-x-1 transition-transform click-feedback-subtle text-slate-500 dark:text-slate-400 hover:bg-indigo-50 dark:hover:bg-slate-800/50 rounded-r-full" href="#">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+                    Foundations
+                </a>
+<a class="flex items-center gap-3 px-6 py-3 font-inter text-sm font-medium hover:translate-x-1 transition-transform click-feedback-subtle text-slate-500 dark:text-slate-400 hover:bg-indigo-50 dark:hover:bg-slate-800/50 rounded-r-full" href="#">
+<span class="material-symbols-outlined text-[20px]">insights</span>
+                    Strategy
+                </a>
+<a class="flex items-center gap-3 px-6 py-3 font-inter text-sm font-medium hover:translate-x-1 transition-transform click-feedback-subtle text-slate-500 dark:text-slate-400 hover:bg-indigo-50 dark:hover:bg-slate-800/50 rounded-r-full" href="#">
+<span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+                    Implementation
+                </a>
+<a class="flex items-center gap-3 px-6 py-3 font-inter text-sm font-medium hover:translate-x-1 transition-transform click-feedback-subtle text-slate-500 dark:text-slate-400 hover:bg-indigo-50 dark:hover:bg-slate-800/50 rounded-r-full" href="#">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+                    Review
+                </a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-full py-3 text-sm font-semibold mb-6 shadow-[0_4px_12px_-4px_rgba(42,20,180,0.4)] hover:-translate-y-0.5 transition-transform">
+                    Start Learning
+                </button>
+<div class="flex flex-col gap-2 border-t border-outline-variant/15 pt-4">
+<a class="flex items-center gap-3 py-2 text-sm text-slate-500 hover:text-indigo-700 transition-colors font-medium" href="#">
+<span class="material-symbols-outlined text-[18px]">help_center</span>
+                        Support
+                    </a>
+<a class="flex items-center gap-3 py-2 text-sm text-slate-500 hover:text-indigo-700 transition-colors font-medium" href="#">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+                        Logout
+                    </a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 p-8 md:p-12 lg:p-20 overflow-y-auto">
+<div class="max-w-4xl mx-auto">
+<!-- Breadcrumb -->
+<div class="flex items-center gap-2 text-sm font-medium text-outline mb-10">
+<span class="hover:text-primary cursor-pointer transition-colors">Learning path</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-on-surface">Module 1</span>
+</div>
+<!-- Hero Section -->
+<div class="mb-16">
+<h1 class="font-headline text-4xl md:text-5xl lg:text-[3.5rem] font-extrabold text-on-surface leading-tight tracking-tight mb-6">
+                        Foundations: Covocational as strategy
+                    </h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant font-medium max-w-3xl leading-relaxed">
+                        Name your callings accurately—so your calendar, supporters, and team stop pulling you toward two different lives.
+                    </p>
+</div>
+<!-- Progress UI (Architectural Asymmetry) -->
+<div class="bg-surface-container-lowest border border-outline-variant/15 rounded-[1rem] p-8 mb-16 shadow-[0_8px_24px_rgba(19,27,46,0.02)]">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-6">
+<div>
+<p class="font-label text-sm text-outline font-semibold uppercase tracking-widest mb-1">Module Status</p>
+<p class="font-headline text-2xl font-bold text-on-surface">Your progress: 0 / 4 steps</p>
+</div>
+<div class="flex gap-4">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl px-6 py-3 font-semibold shadow-[0_8px_24px_-8px_rgba(42,20,180,0.5)] hover:-translate-y-0.5 transition-transform">
+                                Start lesson 1
+                            </button>
+<button class="border border-outline-variant/15 text-secondary hover:bg-surface-container-low rounded-xl px-6 py-3 font-semibold transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                                Download discussion guide (PDF)
+                            </button>
+</div>
+</div>
+<!-- The "Growth Path" Stepper -->
+<div class="relative pt-4">
+<div class="absolute top-[28px] left-0 w-full h-1 bg-surface-dim rounded-full z-0"></div>
+<div class="relative z-10 flex justify-between">
+<div class="flex flex-col items-center gap-3 w-1/4">
+<div class="w-6 h-6 rounded-full bg-surface-container-lowest border-2 border-surface-dim flex items-center justify-center"></div>
+<span class="font-label text-sm font-medium text-outline">Teach</span>
+</div>
+<div class="flex flex-col items-center gap-3 w-1/4">
+<div class="w-6 h-6 rounded-full bg-surface-container-lowest border-2 border-surface-dim flex items-center justify-center"></div>
+<span class="font-label text-sm font-medium text-outline">Practice</span>
+</div>
+<div class="flex flex-col items-center gap-3 w-1/4">
+<div class="w-6 h-6 rounded-full bg-surface-container-lowest border-2 border-surface-dim flex items-center justify-center"></div>
+<span class="font-label text-sm font-medium text-outline">Team</span>
+</div>
+<div class="flex flex-col items-center gap-3 w-1/4">
+<div class="w-6 h-6 rounded-full bg-surface-container-lowest border-2 border-surface-dim flex items-center justify-center"></div>
+<span class="font-label text-sm font-medium text-outline">Read</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- Left Column: Outcomes -->
+<div class="lg:col-span-5 pt-2">
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-8 border-l-4 border-secondary pl-4 py-1">Outcomes</h2>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed">Explain covocational planting as strategy, not a single model</p>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed">Differentiate covocational and bivocational language without shaming anyone</p>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed">Identify one storyline you need to rewrite in your own head</p>
+</li>
+</ul>
+</div>
+<!-- Right Column: Inside this module (Bento Style) -->
+<div class="lg:col-span-7 bg-surface-container-low rounded-2xl p-8 lg:p-10">
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-8">Inside this module</h2>
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_-12px_rgba(19,27,46,0.1)] flex gap-5 hover:translate-x-1 transition-transform duration-300">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold font-headline shrink-0">1</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Teaching</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">Covocational definition and three advantages (missiological, financial, empowerment)</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_-12px_rgba(19,27,46,0.1)] flex gap-5 hover:translate-x-1 transition-transform duration-300">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold font-headline shrink-0">2</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Practice</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">Rewrite your 'public explanation' in 6 sentences</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_-12px_rgba(19,27,46,0.1)] flex gap-5 hover:translate-x-1 transition-transform duration-300">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold font-headline shrink-0">3</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Team prompt</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">Questions for a 30-minute conversation</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_-12px_rgba(19,27,46,0.1)] flex gap-5 hover:translate-x-1 transition-transform duration-300">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold font-headline shrink-0">4</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Further reading</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">Glossary + article links to deepen your understanding</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Callout Box (Architectural Anchor) -->
+<div class="mt-16 bg-surface-container-highest rounded-2xl p-8 lg:p-12 relative overflow-hidden">
+<div class="absolute -right-12 -top-12 opacity-10">
+<span class="material-symbols-outlined text-[180px] text-primary" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<div class="relative z-10 max-w-2xl">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary">key</span>
+<h3 class="font-label text-sm font-bold text-primary uppercase tracking-widest">Key sentence to carry</h3>
+</div>
+<p class="font-headline text-2xl md:text-3xl font-semibold text-on-surface leading-tight">
+                            "Covocational church planting is best thought of as a strategy, not a model."
+                        </p>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

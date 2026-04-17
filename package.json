@@ -1,0 +1,10 @@
+{
+  "name": "covolab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CovoLab static HTML prototypes with shared site navigation",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npx --yes serve public -p 3333"
+  }
+}

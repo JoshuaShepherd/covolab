@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard - CoVocational</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#faf8ff",
+                    "surface-container": "#eaedff",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#c7c4d7",
+                    "on-secondary-container": "#006f66",
+                    "on-primary-container": "#c1beff",
+                    "inverse-primary": "#c3c0ff",
+                    "on-primary-fixed": "#100069",
+                    "primary-container": "#4338ca",
+                    "on-secondary-fixed": "#00201d",
+                    "secondary-container": "#86f2e4",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "surface-container-low": "#f2f3ff",
+                    "surface-variant": "#dae2fd",
+                    "on-surface-variant": "#464554",
+                    "inverse-on-surface": "#eef0ff",
+                    "surface-bright": "#faf8ff",
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "surface": "#faf8ff",
+                    "surface-container-high": "#e2e7ff",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "on-primary-fixed-variant": "#372abf",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#283044",
+                    "on-background": "#131b2e",
+                    "secondary": "#006a61",
+                    "on-tertiary-container": "#bebfff",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#89f5e7",
+                    "tertiary-container": "#3b3bc9",
+                    "primary-fixed": "#e3dfff",
+                    "secondary-fixed-dim": "#6bd8cb",
+                    "surface-dim": "#d2d9f4",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#2a14b4",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e1e0ff",
+                    "surface-container-highest": "#dae2fd",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#005049",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#5148d7",
+                    "outline": "#777586",
+                    "on-tertiary-fixed": "#07006c",
+                    "on-surface": "#131b2e",
+                    "tertiary": "#1f1ab3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": [
+                            "Manrope"
+                    ],
+                    "body": [
+                            "Inter"
+                    ],
+                    "label": [
+                            "Inter"
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6, .font-headline {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="docked full-width top-0 sticky z-50 bg-[#faf8ff]/80 dark:bg-[#131b2e]/80 backdrop-blur-md no-border tonal-shift bg-surface-container-low shadow-sm shadow-indigo-900/5">
+<div class="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
+<div class="text-2xl font-black tracking-tighter text-indigo-700 dark:text-indigo-400">CoVocational</div>
+<div class="hidden md:flex gap-8 items-center font-manrope text-sm font-medium tracking-tight">
+<a class="text-indigo-700 dark:text-indigo-300 font-bold border-b-2 border-indigo-600 scale-95 active:scale-90 transition-transform" href="#">Learning</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90 transition-transform px-3 py-1 rounded-md" href="#">Tools</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90 transition-transform px-3 py-1 rounded-md" href="#">Community</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-indigo-600 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all duration-300 scale-95 active:scale-90 transition-transform px-3 py-1 rounded-md" href="#">Resources</a>
+</div>
+<div class="flex items-center gap-4 text-indigo-700 dark:text-indigo-400">
+<button class="scale-95 active:scale-90 transition-transform hover:bg-white/50 dark:hover:bg-slate-800/50 p-2 rounded-full">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<button class="scale-95 active:scale-90 transition-transform hover:bg-white/50 dark:hover:bg-slate-800/50 p-2 rounded-full">
+<span class="material-symbols-outlined">logout</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 md:py-20 flex flex-col gap-12">
+<!-- Greeting Header -->
+<header class="flex flex-col gap-4">
+<h1 class="font-headline text-4xl md:text-5xl lg:text-[3.5rem] font-bold text-on-surface tracking-tight leading-tight">
+                Good to see you, Alex.
+            </h1>
+<p class="text-lg text-on-surface-variant max-w-2xl">
+                Ready to continue building your foundation? Here's what's on deck for you today.
+            </p>
+</header>
+<!-- Dashboard Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Next Up (Primary Focus) - Col Span 8 -->
+<section class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 sm:p-10 shadow-[0_4px_24px_rgba(19,27,46,0.04)] flex flex-col gap-8 relative overflow-hidden">
+<!-- Decorative subtle gradient background element -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-gradient-to-br from-primary-container/20 to-transparent rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined fill text-primary">play_circle</span>
+<h2 class="font-headline text-2xl font-bold text-on-surface">Next up</h2>
+</div>
+<div class="flex flex-col gap-6 relative z-10">
+<div class="bg-surface-container-low rounded-lg p-6 hover:bg-surface-container transition-colors duration-300">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">import_contacts</span>
+<div>
+<h3 class="font-headline text-xl font-semibold text-on-surface mb-2">Continue: Module 2 — Vocation &amp; worship</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Pick up where you left off. We're exploring how daily work connects to spiritual formation.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-6 hover:bg-surface-container transition-colors duration-300">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">schedule</span>
+<div>
+<h3 class="font-headline text-xl font-semibold text-on-surface mb-2">Practice due: Rhythm planner (20 minutes)</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Map out your key blocks for the upcoming week to ensure intentional margin.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4 mt-auto pt-4 border-t border-outline-variant/15">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-semibold py-3 px-8 rounded-full hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
+                        Continue
+                    </button>
+<a class="text-primary font-medium hover:text-primary-container transition-colors px-4 py-2 flex items-center gap-2 group" href="#">
+                        View full path
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Your Progress - Col Span 4 -->
+<section class="md:col-span-4 bg-surface-container-low rounded-xl p-8 flex flex-col gap-6">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-on-surface">trending_up</span>
+<h2 class="font-headline text-xl font-bold text-on-surface">Your progress</h2>
+</div>
+<div class="flex flex-col gap-5">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<span class="text-sm font-medium text-on-surface-variant">Modules completed</span>
+<span class="font-headline font-bold text-lg text-primary">2/8</span>
+</div>
+<div class="w-full bg-outline-variant/30 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 25%"></div>
+</div>
+</div>
+<div class="h-px w-full bg-outline-variant/20 my-2"></div>
+<div class="flex justify-between items-center group cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="bg-surface-container-highest p-2 rounded-md group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-on-surface text-sm">bookmark</span>
+</div>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Practices saved</span>
+</div>
+<span class="font-headline font-bold text-lg text-on-surface">4</span>
+</div>
+<div class="flex justify-between items-center group cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="bg-surface-container-highest p-2 rounded-md group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-on-surface text-sm">groups</span>
+</div>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Gatherings attended</span>
+</div>
+<span class="font-headline font-bold text-lg text-on-surface">1</span>
+</div>
+</div>
+</section>
+<!-- This Week's Practice - Col Span 6 -->
+<section class="md:col-span-6 bg-surface-container-lowest rounded-xl p-8 shadow-[0_4px_24px_rgba(19,27,46,0.04)] border border-outline-variant/15 flex flex-col h-full justify-between gap-6 relative overflow-hidden">
+<!-- Soft secondary accent block -->
+<div class="absolute top-0 right-0 w-2 h-full bg-secondary"></div>
+<div>
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-4">This week’s practice</h2>
+<p class="text-base text-on-surface-variant leading-relaxed">
+                        Choose one practice you can repeat three times before Sunday: a prayer of presence before work, one honest margin block, or one intentional third-place visit.
+                    </p>
+</div>
+<button class="self-start mt-4 border border-outline-variant/30 text-secondary font-medium py-2.5 px-6 rounded-xl hover:bg-surface-container hover:border-secondary/50 transition-all duration-300 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+                    Open rhythm planner
+                </button>
+</section>
+<!-- Community Strip - Col Span 6 -->
+<section class="md:col-span-6 bg-surface-container-highest rounded-xl p-8 flex flex-col h-full justify-between gap-6 relative overflow-hidden group hover:bg-surface-variant transition-colors duration-500">
+<!-- Decorative icon background -->
+<span class="material-symbols-outlined absolute -bottom-8 -right-8 text-9xl text-primary/5 pointer-events-none group-hover:scale-110 transition-transform duration-700">forum</span>
+<div class="relative z-10">
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-4">You’re not doing this alone</h2>
+<div class="bg-surface-container-lowest/60 backdrop-blur-sm rounded-lg p-5 border border-white/20">
+<div class="flex items-center gap-2 text-primary mb-2">
+<span class="material-symbols-outlined text-[18px]">event</span>
+<span class="text-sm font-bold uppercase tracking-wider">Next gathering</span>
+</div>
+<p class="font-headline text-lg font-semibold text-on-surface mb-1">Thursday, Oct 24 at 7:00 PM</p>
+<p class="text-sm text-on-surface-variant">Topic: ‘Teams that share real weight.’</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4 relative z-10 mt-2">
+<button class="bg-on-surface text-surface py-2.5 px-6 rounded-xl font-medium hover:bg-primary transition-colors duration-300 shadow-sm">
+                        Join gathering
+                    </button>
+<a class="text-on-surface font-medium hover:text-primary transition-colors px-3 py-2 flex items-center gap-2" href="#">
+                        Open community
+                        <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</section>
+</div>
+<!-- Small Footer Note inside Canvas -->
+<div class="text-center mt-8 pb-4">
+<p class="text-sm text-on-surface-variant">
+                Stuck? Start with the <a class="text-primary hover:underline font-medium" href="#">FAQ</a> or ask in <a class="text-primary hover:underline font-medium" href="#">Community</a>.
+            </p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="full-width py-12 tonal-layering no-borders flat no shadows bg-[#f2f3ff] dark:bg-[#0a0f1d] mt-auto">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-manrope font-bold text-indigo-900 dark:text-indigo-100">
+                © 2024 CoVocational. Built for the modern sanctuary. Need help? Contact Support.
+            </div>
+<div class="flex flex-wrap justify-center gap-6 font-inter text-xs uppercase tracking-widest">
+<a class="text-teal-600 font-bold opacity-80 hover:opacity-100 hover:text-indigo-600 transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 dark:text-slate-500 opacity-80 hover:opacity-100 hover:text-indigo-600 transition-colors" href="#">Terms</a>
+<a class="text-slate-500 dark:text-slate-500 opacity-80 hover:opacity-100 hover:text-indigo-600 transition-colors" href="#">Support</a>
+<a class="text-slate-500 dark:text-slate-500 opacity-80 hover:opacity-100 hover:text-indigo-600 transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<link rel="stylesheet" href="/assets/global-nav.css"/>
+<script src="/assets/global-nav.js" defer></script>
+</body></html>

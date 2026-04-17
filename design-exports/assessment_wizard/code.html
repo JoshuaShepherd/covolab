@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Covocational Readiness Snapshot</title>
+<!-- Google Fonts: Manrope (Headline) & Inter (Body) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Design System Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#4338ca",
+                    "inverse-surface": "#283044",
+                    "background": "#faf8ff",
+                    "on-surface-variant": "#464554",
+                    "surface-variant": "#dae2fd",
+                    "surface": "#faf8ff",
+                    "primary": "#2a14b4",
+                    "on-primary-fixed": "#100069",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c7c4d7",
+                    "on-tertiary-container": "#bebfff",
+                    "inverse-on-surface": "#eef0ff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#89f5e7",
+                    "tertiary-fixed": "#e1e0ff",
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "surface-container-high": "#e2e7ff",
+                    "on-primary-fixed-variant": "#372abf",
+                    "on-tertiary-fixed": "#07006c",
+                    "on-background": "#131b2e",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "surface-container-low": "#f2f3ff",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#c1beff",
+                    "secondary-container": "#86f2e4",
+                    "surface-dim": "#d2d9f4",
+                    "surface-container": "#eaedff",
+                    "surface-bright": "#faf8ff",
+                    "on-secondary-fixed-variant": "#005049",
+                    "surface-container-highest": "#dae2fd",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#3b3bc9",
+                    "surface-tint": "#5148d7",
+                    "on-surface": "#131b2e",
+                    "secondary-fixed-dim": "#6bd8cb",
+                    "primary-fixed": "#e3dfff",
+                    "on-secondary-container": "#006f66",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "on-secondary-fixed": "#00201d",
+                    "on-error-container": "#93000a",
+                    "outline": "#777586",
+                    "inverse-primary": "#c3c0ff",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#1f1ab3",
+                    "secondary": "#006a61"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope", "sans-serif"],
+                    "body": ["Inter", "sans-serif"],
+                    "label": ["Inter", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for clean editorial look but allow scrolling */
+        ::-webkit-scrollbar { width: 0px; background: transparent; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Ambient Background Blur (Architectural Editorial Vibe) -->
+<div class="fixed top-[-10%] right-[-5%] w-[600px] h-[600px] bg-primary-fixed-dim/20 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+<div class="fixed bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-secondary-fixed-dim/10 rounded-full blur-[100px] pointer-events-none -z-10"></div>
+<!-- Wizard Header (Minimal, task-focused, suppresses main nav per prompt rules) -->
+<header class="w-full max-w-7xl mx-auto px-8 py-6 flex justify-between items-center z-50">
+<div class="text-2xl font-headline font-black tracking-tighter text-primary">CoVocational</div>
+<button aria-label="Save and exit" class="flex items-center gap-2 text-sm font-label font-medium text-on-surface-variant hover:text-on-surface transition-colors px-4 py-2 rounded-full hover:bg-surface-container-low">
+<span>Save &amp; Exit</span>
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</header>
+<!-- Floating Progress Stepper (Glassmorphism & Tonal Layering) -->
+<div class="sticky top-0 z-40 w-full flex justify-center py-4 bg-surface/80 backdrop-blur-xl">
+<nav aria-label="Progress" class="flex items-center gap-2 md:gap-8 overflow-x-auto px-4 hide-scrollbar max-w-5xl">
+<!-- Step 1: Completed -->
+<div class="flex items-center gap-2 shrink-0">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center text-[10px] font-bold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+<span class="font-label text-sm font-medium text-on-surface">Intro</span>
+</div>
+<div class="w-4 h-px bg-outline-variant/30 hidden md:block"></div>
+<!-- Step 2: Active -->
+<div class="flex items-center gap-2 shrink-0">
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center text-[12px] font-bold">2</div>
+<span class="font-label text-sm font-bold text-primary">Vocation</span>
+</div>
+<div class="w-4 h-px bg-outline-variant/30 hidden md:block"></div>
+<!-- Step 3: Upcoming -->
+<div class="flex items-center gap-2 shrink-0 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-dim text-on-surface-variant flex items-center justify-center text-[12px] font-medium">3</div>
+<span class="font-label text-sm font-medium text-on-surface-variant">Team</span>
+</div>
+<div class="w-4 h-px bg-outline-variant/30 hidden md:block"></div>
+<!-- Step 4: Upcoming -->
+<div class="flex items-center gap-2 shrink-0 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-dim text-on-surface-variant flex items-center justify-center text-[12px] font-medium">4</div>
+<span class="font-label text-sm font-medium text-on-surface-variant">Margin</span>
+</div>
+<div class="w-4 h-px bg-outline-variant/30 hidden md:block"></div>
+<!-- Step 5: Upcoming -->
+<div class="flex items-center gap-2 shrink-0 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-dim text-on-surface-variant flex items-center justify-center text-[12px] font-medium">5</div>
+<span class="font-label text-sm font-medium text-on-surface-variant">Presence</span>
+</div>
+<div class="w-4 h-px bg-outline-variant/30 hidden md:block"></div>
+<!-- Step 6: Upcoming -->
+<div class="flex items-center gap-2 shrink-0 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-dim text-on-surface-variant flex items-center justify-center text-[12px] font-medium">6</div>
+<span class="font-label text-sm font-medium text-on-surface-variant">Results</span>
+</div>
+</nav>
+</div>
+<!-- Main Canvas (Scrollable Wizard Layout) -->
+<main class="flex-grow w-full max-w-3xl mx-auto px-6 pt-16 pb-48 flex flex-col gap-32">
+<!-- 1. INTRO STEP -->
+<section class="flex flex-col items-start gap-8 opacity-50 transition-opacity hover:opacity-100">
+<div class="inline-flex items-center gap-2 bg-surface-container-low px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-secondary text-[18px]">psychology</span>
+<span class="font-label text-xs uppercase tracking-widest font-semibold text-secondary">Step 01 — Overview</span>
+</div>
+<h1 class="font-headline text-5xl md:text-6xl font-black tracking-tight text-on-surface leading-[1.1]">
+                Covocational <br/><span class="text-primary">readiness snapshot</span>
+</h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant leading-relaxed max-w-2xl">
+                This is not a score of your godliness. It’s a mirror for your season—vocation, team, margin, and presence—so CovoLab can suggest a sane next step.
+            </p>
+<button class="mt-4 bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-label font-bold tracking-wide shadow-sm shadow-primary/20 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+                Begin
+            </button>
+</section>
+<!-- 2. QUESTION STEP (Active View - Vocation) -->
+<section class="flex flex-col gap-12 relative">
+<!-- Decorative accent line mimicking architectural grounding -->
+<div class="absolute -left-8 top-0 bottom-0 w-1 bg-surface-container-high rounded-full hidden md:block">
+<div class="w-full h-1/3 bg-primary rounded-full"></div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label text-xs uppercase tracking-widest font-semibold text-primary">Section A</span>
+<h2 class="font-headline text-3xl font-bold text-on-surface">Vocation integration</h2>
+</div>
+<!-- Question 1 -->
+<div class="flex flex-col gap-6">
+<h3 class="font-headline text-xl font-semibold text-on-surface leading-snug">
+                    When you describe your life to a friend, which sentence is closest?
+                </h3>
+<div class="flex flex-col gap-3">
+<!-- Option 1 (Selected) -->
+<label class="relative group cursor-pointer">
+<input checked="" class="peer sr-only" name="q1" type="radio" value="opt1"/>
+<div class="p-6 rounded-xl bg-surface-container-lowest transition-all duration-300 flex items-center gap-4 peer-checked:bg-surface-container-high peer-checked:ring-1 peer-checked:ring-primary/20 group-hover:bg-surface-container-low shadow-sm shadow-on-surface/5">
+<!-- Custom Radio Button -->
+<div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors duration-300 border-outline-variant peer-checked:border-primary peer-checked:bg-primary">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100 transition-opacity"></div>
+</div>
+<span class="font-body text-base text-on-surface-variant peer-checked:text-on-surface peer-checked:font-medium transition-colors">
+                                I mostly have one integrated story—messy, but coherent.
+                            </span>
+</div>
+</label>
+<!-- Option 2 -->
+<label class="relative group cursor-pointer">
+<input class="peer sr-only" name="q1" type="radio" value="opt2"/>
+<div class="p-6 rounded-xl bg-surface-container-lowest transition-all duration-300 flex items-center gap-4 peer-checked:bg-surface-container-high peer-checked:ring-1 peer-checked:ring-primary/20 group-hover:bg-surface-container-low shadow-sm shadow-on-surface/5">
+<div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors duration-300 border-outline-variant group-hover:border-primary/50">
+<div class="w-2 h-2 rounded-full bg-white opacity-0"></div>
+</div>
+<span class="font-body text-base text-on-surface-variant transition-colors">
+                                I feel like I live two stories that don’t touch.
+                            </span>
+</div>
+</label>
+<!-- Option 3 -->
+<label class="relative group cursor-pointer">
+<input class="peer sr-only" name="q1" type="radio" value="opt3"/>
+<div class="p-6 rounded-xl bg-surface-container-lowest transition-all duration-300 flex items-center gap-4 peer-checked:bg-surface-container-high peer-checked:ring-1 peer-checked:ring-primary/20 group-hover:bg-surface-container-low shadow-sm shadow-on-surface/5">
+<div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors duration-300 border-outline-variant group-hover:border-primary/50">
+<div class="w-2 h-2 rounded-full bg-white opacity-0"></div>
+</div>
+<span class="font-body text-base text-on-surface-variant transition-colors">
+                                I’m not sure how to talk about it without apologizing.
+                            </span>
+</div>
+</label>
+</div>
+</div>
+<!-- Question 2 -->
+<div class="flex flex-col gap-6 mt-8">
+<h3 class="font-headline text-xl font-semibold text-on-surface leading-snug">
+                    How do you feel about your marketplace work?
+                </h3>
+<div class="flex flex-col gap-3">
+<label class="relative group cursor-pointer">
+<input class="peer sr-only" name="q2" type="radio" value="opt1"/>
+<div class="p-6 rounded-xl bg-surface-container-lowest transition-all duration-300 flex items-center gap-4 peer-checked:bg-surface-container-high peer-checked:ring-1 peer-checked:ring-primary/20 group-hover:bg-surface-container-low shadow-sm shadow-on-surface/5">
+<div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 border-outline-variant group-hover:border-primary/50">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+</div>
+<span class="font-body text-base text-on-surface-variant">It is a genuine calling I want to keep.</span>
+</div>
+</label>
+<label class="relative group cursor-pointer">
+<input class="peer sr-only" name="q2" type="radio" value="opt2"/>
+<div class="p-6 rounded-xl bg-surface-container-lowest transition-all duration-300 flex items-center gap-4 peer-checked:bg-surface-container-high peer-checked:ring-1 peer-checked:ring-primary/20 group-hover:bg-surface-container-low shadow-sm shadow-on-surface/5">
+<div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 border-outline-variant group-hover:border-primary/50">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+</div>
+<span class="font-body text-base text-on-surface-variant">It is necessary, but I would leave if I could.</span>
+</div>
+</label>
+<label class="relative group cursor-pointer">
+<input class="peer sr-only" name="q2" type="radio" value="opt3"/>
+<div class="p-6 rounded-xl bg-surface-container-lowest transition-all duration-300 flex items-center gap-4 peer-checked:bg-surface-container-high peer-checked:ring-1 peer-checked:ring-primary/20 group-hover:bg-surface-container-low shadow-sm shadow-on-surface/5">
+<div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 border-outline-variant group-hover:border-primary/50">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100"></div>
+</div>
+<span class="font-body text-base text-on-surface-variant">It changes seasonally; I’m discerning.</span>
+</div>
+</label>
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="bg-surface-container-lowest text-primary px-8 py-4 rounded-xl font-label font-bold tracking-wide shadow-sm shadow-primary/5 hover:bg-surface-container-low transition-colors inline-flex items-center gap-2 ring-1 ring-primary/10">
+<span>Next Section</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- 3. RESULTS STEP (Previewed at bottom for layout completeness) -->
+<section class="mt-16 bg-surface-container-low rounded-[2rem] p-8 md:p-12 shadow-sm shadow-on-surface/5 flex flex-col gap-10">
+<header class="flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest px-4 py-2 rounded-full w-fit shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span class="font-label text-xs uppercase tracking-widest font-semibold text-primary">Analysis</span>
+</div>
+<h2 class="font-headline text-4xl font-black text-on-surface">Your snapshot</h2>
+<p class="font-body text-lg text-on-surface-variant">Your current season overview.</p>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Strength Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary-container/20 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<div class="w-12 h-12 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary mb-2 relative z-10">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<h3 class="font-headline text-lg font-bold text-on-surface relative z-10">Strength to build on</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed relative z-10">
+                        You’re already thinking in integrated categories—good soil for covocational formation.
+                    </p>
+</div>
+<!-- Tension Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-surface-dim/30 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant mb-2 relative z-10">
+<span class="material-symbols-outlined">balance</span>
+</div>
+<h3 class="font-headline text-lg font-bold text-on-surface relative z-10">Tension to name honestly</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed relative z-10">
+                        The “two stories” feeling is common—and it’s a calendar problem and a narrative problem.
+                    </p>
+</div>
+<!-- Next Step Card (Full Width Span) -->
+<div class="md:col-span-2 bg-gradient-to-br from-primary to-primary-container p-8 md:p-10 rounded-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative overflow-hidden">
+<div class="absolute right-[-5%] top-[-20%] w-64 h-64 bg-white/5 rounded-full blur-[40px] pointer-events-none"></div>
+<div class="flex flex-col gap-2 relative z-10">
+<span class="font-label text-xs uppercase tracking-widest font-semibold text-on-primary/70">Next step in CovoLab</span>
+<h3 class="font-headline text-2xl font-bold text-on-primary">Go to Module 1</h3>
+</div>
+<button class="bg-surface-container-lowest text-primary px-6 py-3 rounded-xl font-label font-bold shrink-0 shadow-sm shadow-black/10 hover:bg-surface transition-colors relative z-10 flex items-center gap-2">
+<span>Start Module</span>
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+</button>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row gap-4 mt-4 pt-8 border-t border-outline-variant/20">
+<button class="bg-primary text-on-primary px-6 py-3 rounded-xl font-label font-semibold shadow-sm hover:bg-primary/90 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span>Save snapshot to dashboard</span>
+</button>
+<button class="bg-transparent text-on-surface-variant ring-1 ring-outline-variant/50 px-6 py-3 rounded-xl font-label font-medium hover:bg-surface-container-highest transition-colors opacity-60 cursor-not-allowed flex items-center justify-center gap-2" disabled="" title="Coming soon">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email me a PDF (soon)</span>
+</button>
+</div>
+</section>
+</main>
+</body></html>

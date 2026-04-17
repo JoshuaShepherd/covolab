@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How it works - CovoLab</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#1f1ab3",
+                    "outline": "#777586",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "on-secondary": "#ffffff",
+                    "background": "#faf8ff",
+                    "on-secondary-fixed": "#00201d",
+                    "error": "#ba1a1a",
+                    "surface": "#faf8ff",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "tertiary-container": "#3b3bc9",
+                    "on-secondary-fixed-variant": "#005049",
+                    "on-primary-fixed-variant": "#372abf",
+                    "inverse-surface": "#283044",
+                    "surface-bright": "#faf8ff",
+                    "on-secondary-container": "#006f66",
+                    "inverse-primary": "#c3c0ff",
+                    "surface-tint": "#5148d7",
+                    "on-surface": "#131b2e",
+                    "on-primary-container": "#c1beff",
+                    "on-background": "#131b2e",
+                    "primary": "#2a14b4",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#4338ca",
+                    "outline-variant": "#c7c4d7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#464554",
+                    "on-primary-fixed": "#100069",
+                    "secondary-fixed": "#89f5e7",
+                    "on-error-container": "#93000a",
+                    "secondary": "#006a61",
+                    "surface-container-high": "#e2e7ff",
+                    "surface-container": "#eaedff",
+                    "secondary-container": "#86f2e4",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#6bd8cb",
+                    "surface-container-low": "#f2f3ff",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#d2d9f4",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "on-tertiary-fixed": "#07006c",
+                    "on-tertiary-container": "#bebfff",
+                    "surface-container-highest": "#dae2fd",
+                    "surface-variant": "#dae2fd",
+                    "primary-fixed": "#e3dfff",
+                    "tertiary-fixed": "#e1e0ff",
+                    "inverse-on-surface": "#eef0ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+<!-- TopNavBar Component -->
+<nav aria-label="Main Navigation" class="fixed top-0 w-full z-50 bg-[#faf8ff]/80 dark:bg-[#131b2e]/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center h-20 px-8 max-w-7xl mx-auto">
+<!-- Brand -->
+<a class="text-2xl font-black text-[#2a14b4] dark:text-[#dae2fd] tracking-tighter font-headline focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface rounded" href="#">
+                CovoLab
+            </a>
+<!-- Navigation Links (Hidden on Mobile) -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] dark:hover:text-[#ffffff] transition-colors font-headline font-bold text-sm tracking-tight px-3 py-2 hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e]/50 rounded-lg" href="#">Resource Hub</a>
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] dark:hover:text-[#ffffff] transition-colors font-headline font-bold text-sm tracking-tight px-3 py-2 hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e]/50 rounded-lg" href="#">Training</a>
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] dark:hover:text-[#ffffff] transition-colors font-headline font-bold text-sm tracking-tight px-3 py-2 hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e]/50 rounded-lg" href="#">Community</a>
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] dark:hover:text-[#ffffff] transition-colors font-headline font-bold text-sm tracking-tight px-3 py-2 hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e]/50 rounded-lg" href="#">Coaching</a>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<a class="hidden sm:block text-[#2a14b4] dark:text-[#dae2fd] font-headline font-bold text-sm tracking-tight hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e]/50 px-4 py-2 rounded-lg transition-all active:scale-95 duration-150 ease-in-out" href="#">
+                    Sign In
+                </a>
+<a class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold text-sm tracking-tight px-5 py-2.5 rounded-full shadow-[0_4px_14px_0_rgba(42,20,180,0.39)] hover:shadow-[0_6px_20px_rgba(42,20,180,0.23)] hover:-translate-y-0.5 transition-all active:scale-95 duration-150 ease-in-out" href="#">
+                    Get Started
+                </a>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-32 pb-24">
+<!-- Hero Section -->
+<section class="max-w-5xl mx-auto px-6 md:px-8 lg:px-12 mb-24 relative">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-low to-surface opacity-50 rounded-[3rem] -z-10 transform -rotate-1 scale-105"></div>
+<div class="py-16 md:py-24 text-center max-w-3xl mx-auto">
+<h1 class="font-headline font-extrabold text-[2.5rem] md:text-[3.5rem] leading-tight text-primary mb-6 tracking-tight">
+                    How CovoLab works
+                </h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant leading-relaxed">
+                    CovoLab is a blend of guided learning, practical tools, and community touchpoints. You move at a human pace—because covocational life already moves fast enough.
+                </p>
+</div>
+</section>
+<!-- Steps Section (Bento Grid Style) -->
+<section class="max-w-7xl mx-auto px-6 md:px-8 lg:px-12 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Step 1 -->
+<div class="bg-surface-container-low rounded-3xl p-8 md:p-12 relative overflow-hidden group hover:shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300">
+<div class="absolute top-0 right-0 p-8 opacity-10 transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform duration-500">
+<span class="font-headline font-black text-8xl text-primary">1</span>
+</div>
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-surface-container-highest text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="search">search</span>
+</div>
+<h3 class="font-headline font-bold text-2xl mb-4 text-on-surface">Start with clarity</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Short diagnostic language (not judgment) helps you name your season: vocation integration, team capacity, margin, and missional presence.
+                    </p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-low rounded-3xl p-8 md:p-12 relative overflow-hidden group hover:shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 md:mt-12">
+<div class="absolute top-0 right-0 p-8 opacity-10 transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform duration-500">
+<span class="font-headline font-black text-8xl text-primary">2</span>
+</div>
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-surface-container-highest text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="school">school</span>
+</div>
+<h3 class="font-headline font-bold text-2xl mb-4 text-on-surface">Learn in modules</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Each module combines a concise teaching frame with a practice you can repeat in real life—at work, at home, and with your team.
+                    </p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-low rounded-3xl p-8 md:p-12 relative overflow-hidden group hover:shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300">
+<div class="absolute top-0 right-0 p-8 opacity-10 transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform duration-500">
+<span class="font-headline font-black text-8xl text-primary">3</span>
+</div>
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-surface-container-highest text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="build">build</span>
+</div>
+<h3 class="font-headline font-bold text-2xl mb-4 text-on-surface">Use the tools</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Rhythm planning, team mapping, and conversation guides turn ideas into weekly decisions you can actually keep.
+                    </p>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-low rounded-3xl p-8 md:p-12 relative overflow-hidden group hover:shadow-[0_8px_30px_rgb(0,0,0,0.04)] transition-all duration-300 md:mt-12">
+<div class="absolute top-0 right-0 p-8 opacity-10 transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform duration-500">
+<span class="font-headline font-black text-8xl text-primary">4</span>
+</div>
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-surface-container-highest text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="groups">groups</span>
+</div>
+<h3 class="font-headline font-bold text-2xl mb-4 text-on-surface">Gather with others</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Optional live gatherings and async rooms connect you with peers who understand the hidden workload of planting while employed.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Time Guidance Callout -->
+<section class="max-w-4xl mx-auto px-6 md:px-8 mb-32">
+<div class="bg-surface-container-highest rounded-[2rem] p-8 md:p-12 text-center relative overflow-hidden">
+<!-- Decorative Elements -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-surface text-secondary shadow-[0_8px_24px_rgb(0,0,0,0.04)] mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="schedule">schedule</span>
+</div>
+<h2 class="font-headline font-bold text-3xl md:text-4xl text-on-surface mb-4">
+                        Aim for 2–3 hours a week.
+                    </h2>
+<p class="font-body text-lg text-on-surface-variant max-w-2xl mx-auto">
+                        Some weeks will be lighter. The point is continuity, not intensity.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Is / Is Not Comparison -->
+<section class="max-w-6xl mx-auto px-6 md:px-8 lg:px-12 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- What it is -->
+<div class="bg-surface-container-low rounded-3xl p-8 md:p-12 border border-outline-variant/15">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-sm font-bold" data-icon="check">check</span>
+</div>
+<h2 class="font-headline font-bold text-2xl text-on-surface">What it is</h2>
+</div>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="done">done</span>
+<span class="font-body text-on-surface-variant text-lg">A formation lab for integrated callings</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="done">done</span>
+<span class="font-body text-on-surface-variant text-lg">A place to build sustainable systems</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="done">done</span>
+<span class="font-body text-on-surface-variant text-lg">A language toolkit for supporters and senders</span>
+</li>
+</ul>
+</div>
+<!-- What it is not -->
+<div class="bg-surface rounded-3xl p-8 md:p-12 border border-outline-variant/15">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-8 h-8 rounded-full bg-error-container flex items-center justify-center text-on-error-container">
+<span class="material-symbols-outlined text-sm font-bold" data-icon="close">close</span>
+</div>
+<h2 class="font-headline font-bold text-2xl text-on-surface">What it is not</h2>
+</div>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-outline mt-1" data-icon="remove">remove</span>
+<span class="font-body text-on-surface-variant text-lg">A franchise model for church size</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-outline mt-1" data-icon="remove">remove</span>
+<span class="font-body text-on-surface-variant text-lg">A guarantee of funding or attendance</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-outline mt-1" data-icon="remove">remove</span>
+<span class="font-body text-on-surface-variant text-lg">A substitute for your sending relationship or local wisdom</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-4xl mx-auto px-6 md:px-8 text-center pb-12">
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<a class="w-full sm:w-auto bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold text-lg px-8 py-4 rounded-xl shadow-[0_8px_24px_rgb(42,20,180,0.25)] hover:shadow-[0_12px_32px_rgba(42,20,180,0.35)] hover:-translate-y-1 transition-all active:scale-95 duration-150 ease-in-out inline-flex items-center justify-center gap-2" href="#">
+                    Request access
+                    <span class="material-symbols-outlined text-xl" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="font-headline font-semibold text-primary hover:text-primary-container transition-colors inline-flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="arrow_back">arrow_back</span>
+                    Back to home
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer aria-label="Site Footer" class="w-full mt-24 py-16 px-8 bg-[#f2f3ff] dark:bg-[#131b2e] tonal-background-shift-no-borders flat-no-shadows">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<!-- Brand & Trust Line -->
+<div class="col-span-1 md:col-span-2 lg:col-span-1">
+<h2 class="font-['Manrope'] font-extrabold text-[#131b2e] dark:text-[#faf8ff] text-2xl mb-4 tracking-tighter">
+                    CovoLab
+                </h2>
+<p class="font-['Inter'] text-sm leading-relaxed text-[#131b2e]/60 dark:text-[#faf8ff]/60 max-w-xs">
+                    © 2024 CovoLab. Dignifying the call of the bi-vocational planter.
+                </p>
+</div>
+<!-- Links -->
+<div class="col-span-1 flex flex-col gap-4">
+<a class="font-['Inter'] text-sm leading-relaxed text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#006a61] dark:hover:text-[#006a61] transition-colors focus:outline-none focus:ring-2 focus:ring-secondary rounded w-fit" href="#">The Methodology</a>
+<a class="font-['Inter'] text-sm leading-relaxed text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#006a61] dark:hover:text-[#006a61] transition-colors focus:outline-none focus:ring-2 focus:ring-secondary rounded w-fit" href="#">Success Stories</a>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<a class="font-['Inter'] text-sm leading-relaxed text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#006a61] dark:hover:text-[#006a61] transition-colors focus:outline-none focus:ring-2 focus:ring-secondary rounded w-fit" href="#">Contact Support</a>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<a class="font-['Inter'] text-sm leading-relaxed text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#006a61] dark:hover:text-[#006a61] transition-colors focus:outline-none focus:ring-2 focus:ring-secondary rounded w-fit" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-sm leading-relaxed text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#006a61] dark:hover:text-[#006a61] transition-colors focus:outline-none focus:ring-2 focus:ring-secondary rounded w-fit" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<link rel="stylesheet" href="/assets/global-nav.css"/>
+<script src="/assets/global-nav.js" defer></script>
+</body></html>

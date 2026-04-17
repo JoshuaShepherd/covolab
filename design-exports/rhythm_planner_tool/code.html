@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CovoLab - Rhythm Planner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-primary": "#c3c0ff",
+                        "tertiary-fixed": "#e1e0ff",
+                        "surface-dim": "#d2d9f4",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#5148d7",
+                        "secondary-container": "#86f2e4",
+                        "on-primary-container": "#c1beff",
+                        "inverse-surface": "#283044",
+                        "primary-fixed": "#e3dfff",
+                        "on-background": "#131b2e",
+                        "tertiary-container": "#3b3bc9",
+                        "surface-container-high": "#e2e7ff",
+                        "secondary": "#006a61",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c7c4d7",
+                        "surface-bright": "#faf8ff",
+                        "surface": "#faf8ff",
+                        "on-tertiary-container": "#bebfff",
+                        "outline": "#777586",
+                        "on-secondary-container": "#006f66",
+                        "surface-container": "#eaedff",
+                        "tertiary-fixed-dim": "#c0c1ff",
+                        "surface-container-low": "#f2f3ff",
+                        "secondary-fixed-dim": "#6bd8cb",
+                        "primary-container": "#4338ca",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#100069",
+                        "tertiary": "#1f1ab3",
+                        "on-tertiary-fixed-variant": "#2f2ebe",
+                        "background": "#faf8ff",
+                        "surface-container-highest": "#dae2fd",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "inverse-on-surface": "#eef0ff",
+                        "on-secondary-fixed-variant": "#005049",
+                        "on-tertiary-fixed": "#07006c",
+                        "primary": "#2a14b4",
+                        "on-surface-variant": "#464554",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-variant": "#dae2fd",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#131b2e",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#89f5e7",
+                        "on-primary-fixed-variant": "#372abf",
+                        "on-error": "#ffffff"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.125rem",
+                        lg: "0.25rem",
+                        xl: "0.5rem",
+                        full: "0.75rem"
+                    },
+                    fontFamily: {
+                        headline: ["Manrope", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                        label: ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.surface'); color: theme('colors.on-surface'); font-family: theme('fontFamily.body'); }
+        h1, h2, h3, h4, h5, h6 { font-family: theme('fontFamily.headline'); }
+        .glass-nav { background: rgba(250, 248, 255, 0.8); backdrop-filter: blur(20px); }
+        .ghost-border { border-bottom: 1px solid theme('colors.outline-variant'); opacity: 0.8; }
+        .ghost-border:focus-within { border-bottom: 2px solid theme('colors.primary'); opacity: 1; }
+        .ambient-shadow { box-shadow: 0 10px 24px -4px rgba(19, 27, 46, 0.04); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf8ff]/80 dark:bg-[#131b2e]/80 backdrop-blur-md shadow-sm dark:shadow-none transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-8 h-16 max-w-full mx-auto">
+<a class="text-2xl font-bold tracking-tight text-[#2a14b4] dark:text-[#dae2fd] font-['Manrope']" href="#">CovoLab</a>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-['Manrope'] font-semibold text-sm text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#2a14b4] dark:hover:text-[#dae2fd] transition-colors" href="#">Learning</a>
+<a class="font-['Manrope'] font-semibold text-sm text-[#2a14b4] dark:text-[#dae2fd] border-b-2 border-[#2a14b4] pb-1" href="#">Tools</a>
+<a class="font-['Manrope'] font-semibold text-sm text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#2a14b4] dark:hover:text-[#dae2fd] transition-colors" href="#">Community</a>
+<a class="font-['Manrope'] font-semibold text-sm text-[#131b2e]/60 dark:text-[#faf8ff]/60 hover:text-[#2a14b4] dark:hover:text-[#dae2fd] transition-colors" href="#">Resources</a>
+</div>
+<div class="flex items-center gap-4">
+<button aria-label="User Profile Menu" class="text-[#2a14b4] dark:text-[#dae2fd] hover:bg-[#f2f3ff] dark:hover:bg-[#1e293b] rounded-lg p-2 transition-all duration-300 ease-in-out">
+<span aria-hidden="true" class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-grow pt-24 pb-16 px-6 lg:px-12 max-w-7xl mx-auto w-full">
+<!-- Header -->
+<header class="mb-16 max-w-3xl">
+<h1 class="text-5xl lg:text-6xl font-extrabold text-primary mb-6 tracking-tight">Rhythm planner</h1>
+<p class="text-xl text-on-surface-variant font-medium leading-relaxed">
+                Pick practices you can repeat—not heroic ideals. Small repeats beat big speeches.
+            </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Main Content Area -->
+<div class="lg:col-span-8 space-y-12">
+<!-- STEP 1 -->
+<section class="bg-surface-container-low rounded-xl p-8 lg:p-10 ambient-shadow relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-surface-variant group-hover:bg-primary transition-colors duration-300"></div>
+<div class="mb-8">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary-container text-on-primary-container font-headline font-bold text-sm mb-4">1</span>
+<h2 class="text-2xl font-bold text-on-surface">Name your anchors</h2>
+<p class="text-sm text-on-surface-variant mt-2">Establish the non-negotiables before adding new commitments.</p>
+</div>
+<div class="space-y-6">
+<div class="ghost-border pb-2 transition-colors duration-200">
+<label class="block text-sm font-semibold text-on-surface mb-2">Work blocks you cannot move (be honest)</label>
+<textarea class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder-outline resize-none h-10" placeholder="e.g., Monday staff sync, bi-vocational hours..."></textarea>
+</div>
+<div class="ghost-border pb-2 transition-colors duration-200">
+<label class="block text-sm font-semibold text-on-surface mb-2">Household non-negotiables</label>
+<textarea class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder-outline resize-none h-10" placeholder="e.g., School drop-off, Friday family dinner..."></textarea>
+</div>
+<div class="ghost-border pb-2 transition-colors duration-200">
+<label class="block text-sm font-semibold text-on-surface mb-2">Existing church rhythms (gatherings, prep)</label>
+<textarea class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder-outline resize-none h-10" placeholder="e.g., Sunday morning, Wednesday setup..."></textarea>
+</div>
+</div>
+</section>
+<!-- STEP 2 -->
+<section class="bg-surface-container-lowest rounded-xl p-8 lg:p-10 ambient-shadow border border-outline-variant/15 relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-surface-variant group-hover:bg-secondary transition-colors duration-300"></div>
+<div class="mb-8">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-variant text-on-surface font-headline font-bold text-sm mb-4">2</span>
+<h2 class="text-2xl font-bold text-on-surface">Choose three 'big rocks' this month</h2>
+<p class="text-sm text-on-surface-variant mt-2">Select realistic practices to integrate into your flow.</p>
+</div>
+<div class="space-y-4">
+<label class="flex items-start gap-4 p-4 rounded-lg hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/20">
+<div class="flex-shrink-0 mt-0.5">
+<input class="w-5 h-5 rounded border-outline text-secondary focus:ring-secondary focus:ring-offset-surface-container-lowest bg-transparent" type="checkbox"/>
+</div>
+<span class="text-on-surface font-medium">One weekly rest block (device off)</span>
+</label>
+<label class="flex items-start gap-4 p-4 rounded-lg hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/20">
+<div class="flex-shrink-0 mt-0.5">
+<input class="w-5 h-5 rounded border-outline text-secondary focus:ring-secondary focus:ring-offset-surface-container-lowest bg-transparent" type="checkbox"/>
+</div>
+<span class="text-on-surface font-medium">One intentional relationship meal</span>
+</label>
+<label class="flex items-start gap-4 p-4 rounded-lg hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/20">
+<div class="flex-shrink-0 mt-0.5">
+<input class="w-5 h-5 rounded border-outline text-secondary focus:ring-secondary focus:ring-offset-surface-container-lowest bg-transparent" type="checkbox"/>
+</div>
+<span class="text-on-surface font-medium">One third-place visit (same day/time when possible)</span>
+</label>
+<label class="flex items-start gap-4 p-4 rounded-lg hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/20">
+<div class="flex-shrink-0 mt-0.5">
+<input class="w-5 h-5 rounded border-outline text-secondary focus:ring-secondary focus:ring-offset-surface-container-lowest bg-transparent" type="checkbox"/>
+</div>
+<span class="text-on-surface font-medium">One team alignment meeting</span>
+</label>
+<label class="flex items-start gap-4 p-4 rounded-lg hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/20">
+<div class="flex-shrink-0 mt-0.5">
+<input class="w-5 h-5 rounded border-outline text-secondary focus:ring-secondary focus:ring-offset-surface-container-lowest bg-transparent" type="checkbox"/>
+</div>
+<span class="text-on-surface font-medium">One hour of slow reading / prayer</span>
+</label>
+</div>
+</section>
+<!-- STEP 3 -->
+<section class="bg-surface-container-low rounded-xl p-8 lg:p-10 ambient-shadow relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-surface-variant group-hover:bg-tertiary transition-colors duration-300"></div>
+<div class="mb-8">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-variant text-on-surface font-headline font-bold text-sm mb-4">3</span>
+<h2 class="text-2xl font-bold text-on-surface">Protect margin for the unexpected</h2>
+<p class="text-sm text-on-surface-variant mt-3 leading-relaxed max-w-2xl">
+                            Margin is where the 'God-gets-tos' happen—the conversation you didn't schedule, the neighbor who needs help, the coworker who finally asks a real question.
+                        </p>
+</div>
+<div class="space-y-8">
+<div class="ghost-border pb-2 transition-colors duration-200">
+<label class="block text-sm font-semibold text-on-surface mb-2">I will protect margin by...</label>
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder-outline" placeholder="e.g., Blocking out Friday afternoons..." type="text"/>
+</div>
+<div class="ghost-border pb-2 transition-colors duration-200">
+<label class="block text-sm font-semibold text-on-surface mb-2">I will say no to...</label>
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder-outline" placeholder="e.g., Unplanned evening meetings..." type="text"/>
+</div>
+</div>
+</section>
+<!-- Action Bar -->
+<div class="flex flex-col sm:flex-row items-center justify-between bg-surface-container-highest p-6 rounded-xl ambient-shadow gap-6">
+<div class="flex-1">
+<h3 class="font-bold text-lg text-on-surface">Your month at a glance</h3>
+<p class="text-sm text-on-surface-variant">Review and save your commitments.</p>
+</div>
+<div class="flex flex-wrap gap-4 items-center justify-end w-full sm:w-auto">
+<button class="px-5 py-2.5 rounded-xl text-sm font-semibold text-on-surface hover:bg-surface-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Reset</button>
+<button class="px-5 py-2.5 rounded-xl text-sm font-semibold text-secondary border border-outline-variant/30 hover:bg-surface-container-lowest transition-colors flex items-center gap-2 focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">download</span>
+                            Download PDF
+                        </button>
+<button class="px-6 py-2.5 rounded-xl text-sm font-semibold text-on-primary bg-gradient-to-r from-primary to-primary-container shadow-md hover:shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Save</button>
+</div>
+</div>
+</div>
+<!-- Sidebar -->
+<aside class="lg:col-span-4">
+<div class="sticky top-28 space-y-6">
+<div class="bg-surface-container-low rounded-xl p-6 ambient-shadow">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span aria-hidden="true" class="material-symbols-outlined">spa</span>
+</div>
+<h3 class="text-lg font-bold text-on-surface">Gentle guardrails</h3>
+</div>
+<ul class="space-y-5">
+<li class="flex gap-4 items-start">
+<span aria-hidden="true" class="material-symbols-outlined text-secondary text-xl mt-0.5">fiber_manual_record</span>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                                    If everything feels urgent, your calendar is telling the truth about overload.
+                                </p>
+</li>
+<li class="flex gap-4 items-start">
+<span aria-hidden="true" class="material-symbols-outlined text-secondary text-xl mt-0.5">fiber_manual_record</span>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                                    Third places shouldn't become a performance. Consistency beats intensity.
+                                </p>
+</li>
+</ul>
+</div>
+<!-- Decorative Image contextually supporting 'gentle guardrails/peace' -->
+<div class="rounded-xl overflow-hidden h-48 bg-surface-container-highest ambient-shadow relative">
+<img alt="Calm water reflecting soft sunlight through green trees representing peace and margin" class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-overlay" data-alt="Soft sunlight filtering through dense green leaves reflecting on a perfectly calm dark lake, creating a serene, quiet atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3pUmFACukgWtV-SdWFAToWpTT1_Vcx10Cbqo1D2b770KNwz1fjmX51EguK_sHyhhi3s-u-fcZqpgk-8nJNcnKwpAYLe5rNLVAqLoUm2T2fk_YLTv-zK7bh7Zpktk5aBhBQGFfGyWgqIZdOwJ3PhmiY4ywB47sWxoxll_mslTadlI4qkQFyJcmVk-riM5QsKXTm8EEjxLuuDTbkv5t9hExokAqKcm6CsXcf9FINf9X5E4Y530_8GNiahRHaCZ_jBlGH6CRTJgQyZ0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 to-transparent"></div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-[#dae2fd]/15 bg-[#f2f3ff] dark:bg-[#131b2e] tonal shift using surface_container_low flex flex-col md:flex-row justify-between items-center px-12 max-w-7xl mx-auto">
+<p class="font-['Inter'] text-xs font-normal tracking-wide text-[#006a61] dark:text-[#00c4b4]">© 2024 CovoLab. Dignifying the rhythm of leadership. All rights reserved.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="font-['Inter'] text-xs font-normal tracking-wide text-[#131b2e]/50 dark:text-[#faf8ff]/50 hover:text-[#2a14b4] dark:hover:text-[#dae2fd]" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-xs font-normal tracking-wide text-[#131b2e]/50 dark:text-[#faf8ff]/50 hover:text-[#2a14b4] dark:hover:text-[#dae2fd]" href="#">Terms of Service</a>
+<a class="font-['Inter'] text-xs font-normal tracking-wide text-[#131b2e]/50 dark:text-[#faf8ff]/50 hover:text-[#2a14b4] dark:hover:text-[#dae2fd]" href="#">Contact Support</a>
+</div>
+</footer>
+</body></html>

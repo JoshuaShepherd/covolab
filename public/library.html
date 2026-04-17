@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CoVocational - Resource Library</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#006f66",
+                        "surface-dim": "#d2d9f4",
+                        "on-primary-container": "#c1beff",
+                        "on-tertiary-fixed-variant": "#2f2ebe",
+                        "secondary-fixed-dim": "#6bd8cb",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#dae2fd",
+                        "surface-container": "#eaedff",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#faf8ff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#3b3bc9",
+                        "inverse-surface": "#283044",
+                        "surface-container-highest": "#dae2fd",
+                        "outline-variant": "#c7c4d7",
+                        "primary": "#2a14b4",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-tint": "#5148d7",
+                        "secondary-container": "#86f2e4",
+                        "on-surface": "#131b2e",
+                        "on-tertiary-container": "#bebfff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-background": "#131b2e",
+                        "tertiary": "#1f1ab3",
+                        "primary-fixed": "#e3dfff",
+                        "surface-container-high": "#e2e7ff",
+                        "surface": "#faf8ff",
+                        "tertiary-fixed-dim": "#c0c1ff",
+                        "surface-container-low": "#f2f3ff",
+                        "on-primary-fixed": "#100069",
+                        "secondary-fixed": "#89f5e7",
+                        "on-error-container": "#93000a",
+                        "secondary": "#006a61",
+                        "on-tertiary-fixed": "#07006c",
+                        "inverse-primary": "#c3c0ff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#005049",
+                        "background": "#faf8ff",
+                        "inverse-on-surface": "#eef0ff",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#464554",
+                        "tertiary-fixed": "#e1e0ff",
+                        "outline": "#777586",
+                        "on-primary-fixed-variant": "#372abf",
+                        "primary-container": "#4338ca",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-[#faf8ff]/80 dark:bg-[#131b2e]/80 backdrop-blur-md docked full-width top-0 sticky z-50 no-border tonal-shift bg-surface-container-low shadow-sm shadow-indigo-900/5 transition-all duration-300">
+<div class="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
+<a class="text-2xl font-black tracking-tighter text-indigo-700 dark:text-indigo-400 font-headline" href="#">CoVocational</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-manrope text-sm font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-indigo-600 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all duration-300 px-3 py-2 rounded-md" href="#">Home</a>
+<a class="font-manrope text-sm font-medium tracking-tight text-indigo-700 dark:text-indigo-300 font-bold border-b-2 border-indigo-600 px-3 py-2" href="#">Resources</a>
+<a class="font-manrope text-sm font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-indigo-600 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all duration-300 px-3 py-2 rounded-md" href="#">Tools</a>
+<a class="font-manrope text-sm font-medium tracking-tight text-slate-600 dark:text-slate-400 hover:text-indigo-600 hover:bg-white/50 dark:hover:bg-slate-800/50 transition-all duration-300 px-3 py-2 rounded-md" href="#">AI Hub</a>
+</div>
+<div class="flex items-center space-x-4">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span>
+<input class="pl-9 pr-4 py-2 bg-surface-container-lowest border-b border-outline-variant/15 text-sm font-label rounded-t-md focus:border-primary focus:ring-0 w-64 transition-colors bg-transparent" placeholder="Search resources..." type="text"/>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-label text-sm font-medium px-6 py-2.5 rounded-full hover:shadow-[0_4px_24px_rgba(42,20,180,0.2)] transition-all scale-95 active:scale-90">Get Started</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="bg-surface-container-low pt-24 pb-32 relative overflow-hidden">
+<div class="absolute inset-0 opacity-30 bg-gradient-to-br from-surface-variant to-transparent"></div>
+<div class="max-w-7xl mx-auto px-8 relative z-10 flex flex-col items-center text-center">
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tight text-on-surface mb-6 leading-tight">
+                    The Living <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Resource</span>
+</h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto mb-12">
+                    Curated tools, theological insights, and management frameworks designed for the modern co-vocational church planter.
+                </p>
+<!-- Search & Filter Bar (Hero) -->
+<div class="w-full max-w-4xl bg-surface-container-lowest p-2 rounded-full shadow-[0_8px_32px_rgba(19,27,46,0.04)] flex flex-col md:flex-row items-center gap-2">
+<div class="flex-grow flex items-center pl-4 w-full md:w-auto">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body text-on-surface placeholder:text-outline py-3" placeholder="Find sermons, guides, or templates..." type="text"/>
+</div>
+<div class="hidden md:block w-px h-8 bg-surface-container-high mx-2"></div>
+<div class="flex items-center gap-2 w-full md:w-auto overflow-x-auto px-2 pb-2 md:pb-0 hide-scrollbar">
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-primary-container/10 text-primary font-label text-sm font-medium border border-primary/20">All</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full hover:bg-surface-container-high text-on-surface-variant font-label text-sm transition-colors border border-outline-variant/15">Theology</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full hover:bg-surface-container-high text-on-surface-variant font-label text-sm transition-colors border border-outline-variant/15">Management</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full hover:bg-surface-container-high text-on-surface-variant font-label text-sm transition-colors border border-outline-variant/15">Community</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Resource Grid Section -->
+<section class="max-w-7xl mx-auto px-8 py-24 -mt-16 relative z-20">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline text-3xl font-bold text-on-surface">Featured Tools</h2>
+<p class="font-body text-sm text-on-surface-variant mt-2">Essential frameworks for building your sanctuary.</p>
+</div>
+<button class="text-secondary font-label text-sm font-medium flex items-center hover:text-on-secondary-container transition-colors">
+                    View All <span class="material-symbols-outlined text-sm ml-1">arrow_forward</span>
+</button>
+</div>
+<!-- Bento/Masonry Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Featured Card -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 shadow-[0_4px_24px_rgba(19,27,46,0.04)] flex flex-col md:flex-row gap-8 items-center border border-outline-variant/15 group hover:shadow-[0_8px_32px_rgba(19,27,46,0.08)] transition-all">
+<div class="w-full md:w-1/2 aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-high relative">
+<img alt="Team collaborating in a modern workspace" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Modern bright workspace with people collaborating around a wooden table discussing church plant strategies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdZc_ucJ3wEM5R2BfZZZH24gF53VYkuv2epBTofdGAA7bHOyLbpzs12dXkyE8INvzpnD3OCcL9Xll10rWbXFX9DRqPvM4bNAKaeAt12P7_jb3aYVjwbJAkOq3j4IIYSwCQmhbm03kiN76Wu4L7QHpOxNa49F3dXaRk34kfn7CHONjWN7h94iaV5KEdJS8Tvb4R1a6dMtWq0ficpHwlS_sLnaWDF1l3mbnZnFg52Dmb70Le3Ip2U-FQOD5uqPn9yqMm1ROjqf0fWKc"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur px-3 py-1 rounded-full text-xs font-label font-medium text-primary">Management</div>
+</div>
+<div class="w-full md:w-1/2 flex flex-col justify-center">
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3">The Co-Vocational Playbook: Balancing Calling &amp; Career</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 leading-relaxed">A comprehensive guide to managing time, avoiding burnout, and thriving in both your secular profession and church planting calling.</p>
+<div class="flex items-center gap-4 mt-auto">
+<img alt="Author avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Professional headshot of a man with short hair and a beard wearing a casual button-down shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSY1RioPLG__X1o4TZ5hmfI0onafCFYFV_NQ0XqiAbhE2z8wOgNg48ePr_OIGEroc9ZGFZdCks3I4j3y4hs6p1c3ThsO9-4YRVwTVi7S_IToahMp_smdvxAGFyaihKlL8FDNVxTbAA82rxQK4pFCYeu83UPPdDSDrA1FLkEscbxqPytAI0YPqfvFzJBQKy7AUe8Ubr6zMS_cN5-kX6beT4qc_EUoN5vliytBL3tJEj2k7ikKPAyBwSqpXe8liqUxGGo8rbl_1_kx0"/>
+<div>
+<p class="font-label text-sm font-medium text-on-surface">Dr. Marcus Vance</p>
+<p class="font-label text-xs text-on-surface-variant">45 min read</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 shadow-[0_4px_24px_rgba(19,27,46,0.04)] flex flex-col border border-outline-variant/15 hover:-translate-y-1 transition-transform">
+<div class="w-full aspect-video rounded-lg overflow-hidden bg-surface-container-high mb-6 relative">
+<img alt="Open bible on wooden table" class="w-full h-full object-cover" data-alt="Open leather bound bible on a rustic wooden table with soft morning light illuminating the pages" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGbfbklBj69nC7C0HWeMN7i12M5WYhot0Kbr0Hrnt5RLTucygd3arYPX50Zx1nELIogvITb968hfKmESUOc2IHficbhAPDpnWl71_36pWqMwLzHvFQlh4Wa8e0C-0mNw7-OoEphl9srP8alqfyZgBZ_tEbj3hYf9tIwGpLHQK1J7TdeAF9yDZJzA71IBMsTP2cUbpzrNdPPog-KQKkelijK6xL9uHZMSB_EsmREbqRGzCAMFqslL2V67sVENxSjtzhAJqlgBvVg-Q"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-1 rounded-full text-xs font-label font-medium text-secondary">Theology</div>
+</div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-2">Exegetical Frameworks for Modern Contexts</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4 flex-grow">Bridging ancient texts to contemporary urban environments without losing theological depth.</p>
+<button class="self-start text-primary font-label text-sm font-medium mt-auto group flex items-center">
+                        Read Guide <span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<!-- Small Card 2 -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 shadow-[0_4px_24px_rgba(19,27,46,0.04)] flex flex-col border border-outline-variant/15 hover:-translate-y-1 transition-transform">
+<div class="w-full aspect-video rounded-lg overflow-hidden bg-surface-container-high mb-6 relative">
+<img alt="Community gathering" class="w-full h-full object-cover" data-alt="Diverse group of people sitting in a circle in a modern living room setting, engaged in deep conversation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlTt7E0DHQD7iIvi-r-Rsm8PAR9CgyVVzAiVQSORKAJe30hSOn_dxqV6p7XsZV23PKZDuzDPmUwRs1maCifWcknBOu8B89xFleRsSHnJK_3617XamD5mbAfZVIHsTJWeS1wqsap8XQrCZYJOSeT0guz3nWJKQsDbtuDfso93bTBypxi4Xl8mufYLKClQvmIrZ9F9knc1luLqCWDISk_s6Yn7gDFzf5yLoAKzhbviI90rL-PeIo85a2GUkDahASs32cB8i594KBlHQ"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-1 rounded-full text-xs font-label font-medium text-tertiary">Community</div>
+</div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-2">Cultivating Authentic Missional Communities</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4 flex-grow">Practical steps to move beyond Sunday gatherings into shared life and neighborhood impact.</p>
+<button class="self-start text-primary font-label text-sm font-medium mt-auto group flex items-center">
+                        Read Guide <span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<!-- Small Card 3 -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 shadow-[0_4px_24px_rgba(19,27,46,0.04)] flex flex-col border border-outline-variant/15 hover:-translate-y-1 transition-transform">
+<div class="w-full aspect-video rounded-lg overflow-hidden bg-surface-container-high mb-6 relative">
+<img alt="Financial planning" class="w-full h-full object-cover" data-alt="Close up of hands reviewing financial documents and charts on a clean white desk with a laptop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRcILjQ80iK5ErURyNRTvfan2kWICw6LmXvDL9cafp07CELDJY0-5h5JKAgw0wi9Ge8G1k7W-UC6X7FydQFxf4_bSUN3hQquzdQeFrYwdDoD_qxA2Y6FM9LdUxbnHhofkdZiDWXKWSigIUqvRZSZ74np6JMMmg6-N6PZWadzXyKBQGT8io1uTpkWyEqiyc_t2C_iofRA7EHy8lvtpFDS55ZQ8bnzrXP8DcFB91BS1wu57kQ5aCx0dOE-FSBY4dSex3EU7H7eUgZwU"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-1 rounded-full text-xs font-label font-medium text-primary">Management</div>
+</div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-2">Financial Stewardship for New Plants</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4 flex-grow">Budgeting templates, bi-vocational tax considerations, and transparent funding models.</p>
+<button class="self-start text-primary font-label text-sm font-medium mt-auto group flex items-center">
+                        Download Tools <span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<!-- Small Card 4 -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 shadow-[0_4px_24px_rgba(19,27,46,0.04)] flex flex-col border border-outline-variant/15 hover:-translate-y-1 transition-transform">
+<div class="w-full aspect-video rounded-lg overflow-hidden bg-surface-container-high mb-6 relative">
+<img alt="Preaching" class="w-full h-full object-cover" data-alt="Man standing at a minimalist wooden podium speaking passionately to an audience in a bright contemporary space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeNUtREZPG-Z-_8rnnMeNJc40e64LUVAp907NKJdGu68tjzd-42kd1-bZFmQXduoa51k0idJLq5kmrnygw6Yt5nsIo0aF7ZR1Et1cPRMfVi2Gqc0_q72rGzosNWcMiGIT24NYw8yBrW4HqxjAim-QzmfQvM_lwTyBKRuZS7Q4cNbpe_LQbaeR-cNQuYHsfQjvqGSBbK2HmTm3xktXZdrwIdcGo6ybPMkrurccL0irOz58UsIFNPSXvtLpc-g9WhhTVTbFTbRgekB8"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-1 rounded-full text-xs font-label font-medium text-secondary">Theology</div>
+</div>
+<h3 class="font-headline text-lg font-bold text-on-surface mb-2">The Art of the 20-Minute Sermon</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4 flex-grow">Maximizing impact when time is limited. Structuring messages for post-Christian audiences.</p>
+<button class="self-start text-primary font-label text-sm font-medium mt-auto group flex items-center">
+                        Watch Series <span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="px-8 py-3 rounded-xl border border-outline-variant/30 text-on-surface font-label font-medium hover:bg-surface-container-low transition-colors inline-flex items-center gap-2">
+                    Load More Resources
+                    <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f2f3ff] dark:bg-[#0a0f1d] full-width py-12 tonal-layering no-borders flat no shadows">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-manrope font-bold text-indigo-900 dark:text-indigo-100 text-xl">
+                CoVocational
+            </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-inter text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-indigo-600 transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-indigo-600 transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-indigo-600 transition-colors opacity-80 hover:opacity-100" href="#">Support</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-indigo-600 transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+</div>
+<div class="font-inter text-xs uppercase tracking-widest text-slate-500">
+                © 2024 CoVocational. Built for the modern sanctuary.
+            </div>
+</div>
+</footer>
+<link rel="stylesheet" href="/assets/global-nav.css"/>
+<script src="/assets/global-nav.js" defer></script>
+</body></html>

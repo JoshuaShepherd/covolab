@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FAQ - CovoLab</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Manrope (Headline) and Inter (Body) -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#5148d7",
+                    "on-background": "#131b2e",
+                    "primary": "#2a14b4",
+                    "outline-variant": "#c7c4d7",
+                    "tertiary-container": "#3b3bc9",
+                    "on-surface-variant": "#464554",
+                    "surface-variant": "#dae2fd",
+                    "secondary-container": "#86f2e4",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#100069",
+                    "inverse-primary": "#c3c0ff",
+                    "secondary-fixed-dim": "#6bd8cb",
+                    "secondary": "#006a61",
+                    "inverse-surface": "#283044",
+                    "on-primary-fixed-variant": "#372abf",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "surface-dim": "#d2d9f4",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#faf8ff",
+                    "on-tertiary-fixed": "#07006c",
+                    "on-secondary-fixed": "#00201d",
+                    "on-surface": "#131b2e",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f2f3ff",
+                    "surface-container-highest": "#dae2fd",
+                    "outline": "#777586",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#006f66",
+                    "secondary-fixed": "#89f5e7",
+                    "on-primary-container": "#c1beff",
+                    "surface": "#faf8ff",
+                    "background": "#faf8ff",
+                    "tertiary-fixed": "#e1e0ff",
+                    "tertiary": "#1f1ab3",
+                    "surface-container": "#eaedff",
+                    "on-tertiary-container": "#bebfff",
+                    "surface-container-high": "#e2e7ff",
+                    "primary-container": "#4338ca",
+                    "inverse-on-surface": "#eef0ff",
+                    "primary-fixed": "#e3dfff",
+                    "on-secondary-fixed-variant": "#005049"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": ["Manrope", "sans-serif"],
+                    "body": ["Inter", "sans-serif"],
+                    "label": ["Inter", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col antialiased selection:bg-surface-variant selection:text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf8ff]/80 dark:bg-[#131b2e]/80 backdrop-blur-md shadow-sm dark:shadow-none no-border tonal-shift bg-opacity-80">
+<div class="flex justify-between items-center px-8 py-4 max-w-screen-2xl mx-auto">
+<!-- Brand Logo -->
+<a class="text-2xl font-extrabold text-[#2a14b4] dark:text-[#dae2fd] tracking-tighter font-headline" href="#">
+                CovoLab
+            </a>
+<!-- Navigation Links (Web) -->
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] transition-colors font-headline font-bold tracking-tight hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e] rounded-lg transition-all px-3 py-1 scale-95 duration-200 ease-in-out" href="#">How it works</a>
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] transition-colors font-headline font-bold tracking-tight hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e] rounded-lg transition-all px-3 py-1 scale-95 duration-200 ease-in-out" href="#">Learning path</a>
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] transition-colors font-headline font-bold tracking-tight hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e] rounded-lg transition-all px-3 py-1 scale-95 duration-200 ease-in-out" href="#">Tools</a>
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] transition-colors font-headline font-bold tracking-tight hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e] rounded-lg transition-all px-3 py-1 scale-95 duration-200 ease-in-out" href="#">Community</a>
+<a class="text-[#131b2e]/70 dark:text-[#faf8ff]/70 hover:text-[#2a14b4] transition-colors font-headline font-bold tracking-tight hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e] rounded-lg transition-all px-3 py-1 scale-95 duration-200 ease-in-out" href="#">Resources</a>
+<a class="text-[#2a14b4] dark:text-white border-b-2 border-[#2a14b4] pb-1 font-headline font-bold tracking-tight hover:bg-[#f2f3ff] dark:hover:bg-[#131b2e] rounded-lg transition-all px-3 py-1 scale-95 duration-200 ease-in-out flex flex-col justify-center" href="#">FAQ</a>
+</div>
+<!-- Actions -->
+<div class="hidden md:flex space-x-4 items-center">
+<a class="font-headline font-bold text-primary hover:text-primary-container transition-colors px-4 py-2" href="#">Sign in</a>
+<a class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold rounded-xl px-6 py-2 shadow-sm hover:shadow-md transition-all" href="#">Request access</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-32 pb-24 px-6 md:px-12 max-w-screen-xl mx-auto w-full">
+<!-- Hero Section -->
+<header class="mb-16 md:mb-24 md:w-2/3">
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold text-primary mb-6 tracking-tight leading-tight">FAQ</h1>
+<p class="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">Straight answers for busy planters.</p>
+</header>
+<!-- FAQ Layout (Asymmetric/Editorial) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+<!-- Context Sidebar (Editorial Element) -->
+<div class="lg:col-span-4 lg:col-start-1">
+<div class="sticky top-32 bg-surface-container-low rounded-xl p-8 border border-outline-variant/15">
+<div class="flex items-center space-x-3 mb-6">
+<span class="material-symbols-outlined text-secondary text-2xl" style="font-variation-settings: 'FILL' 1;">help_outline</span>
+<h3 class="font-headline font-bold text-xl text-on-surface">Need more context?</h3>
+</div>
+<p class="font-body text-sm text-on-surface-variant mb-8 leading-relaxed">
+                        Covocational planting breaks traditional molds. These questions address the practical tensions of integrating calling, career, and community.
+                    </p>
+<div class="space-y-4">
+<p class="font-headline font-bold text-sm text-on-surface uppercase tracking-wider">Still stuck?</p>
+<a class="block w-full text-center bg-surface border border-outline-variant/15 text-secondary font-headline font-bold rounded-xl py-3 hover:bg-surface-container-highest transition-colors shadow-[0_4px_24px_rgba(19,27,46,0.04)]" href="#">
+                            Request access
+                        </a>
+<a class="block w-full text-center bg-transparent border border-outline-variant/15 text-on-surface font-headline font-bold rounded-xl py-3 hover:bg-surface-container-low transition-colors" href="#">
+                            Open community
+                        </a>
+</div>
+</div>
+</div>
+<!-- FAQ Items (Bento/Card Style) -->
+<div class="lg:col-span-8 lg:col-start-5 space-y-6">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/15 shadow-[0_4px_24px_rgba(19,27,46,0.04)] hover:shadow-md transition-shadow group">
+<h3 class="font-headline text-2xl font-bold text-primary mb-4 pr-8 relative">
+                        Is covocational only for micro churches?
+                        <span class="material-symbols-outlined absolute top-1 right-0 text-outline group-hover:text-primary transition-colors">add</span>
+</h3>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        No. Covocational church planting is a strategy and a financial framework, not a single size model. It can take different forms; the unifying idea is integrated callings and sustainable presence.
+                    </p>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/15 shadow-[0_4px_24px_rgba(19,27,46,0.04)] hover:shadow-md transition-shadow group">
+<h3 class="font-headline text-2xl font-bold text-primary mb-4 pr-8 relative">
+                        Is this the same as bivocational?
+                        <span class="material-symbols-outlined absolute top-1 right-0 text-outline group-hover:text-primary transition-colors">add</span>
+</h3>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        People use words differently. Practically, many planters are “bi” in schedule. Covocational language highlights partnership between callings—marketplace vocation not treated as a temporary support act for “real ministry.”
+                    </p>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/15 shadow-[0_4px_24px_rgba(19,27,46,0.04)] hover:shadow-md transition-shadow group">
+<h3 class="font-headline text-2xl font-bold text-primary mb-4 pr-8 relative">
+                        I’m exhausted. Is CovoLab going to add more guilt?
+                        <span class="material-symbols-outlined absolute top-1 right-0 text-outline group-hover:text-primary transition-colors">add</span>
+</h3>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        No. If you’re depleted, start with margin and team conversations—not more content. The lab is built to name reality without shaming you for it.
+                    </p>
+</div>
+<!-- Item 4 -->
+<div class="bg-surface-container-low rounded-xl p-8 border border-outline-variant/15 group">
+<h3 class="font-headline text-2xl font-bold text-primary mb-4 pr-8 relative">
+                        Do I need my denomination or network to sign off?
+                        <span class="material-symbols-outlined absolute top-1 right-0 text-outline group-hover:text-primary transition-colors">add</span>
+</h3>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        CovoLab is educational. Your sending relationship and accountability stay primary. Use the language tools to align supporters; don’t bypass your leaders.
+                    </p>
+</div>
+<!-- Item 5 -->
+<div class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/15 shadow-[0_4px_24px_rgba(19,27,46,0.04)] hover:shadow-md transition-shadow group">
+<h3 class="font-headline text-2xl font-bold text-primary mb-4 pr-8 relative">
+                        What if I’m not the lead planter?
+                        <span class="material-symbols-outlined absolute top-1 right-0 text-outline group-hover:text-primary transition-colors">add</span>
+</h3>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        Many roles benefit: co-planters, spouses, coaches, and team leaders. Formation is shared work.
+                    </p>
+</div>
+<!-- Item 6 -->
+<div class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/15 shadow-[0_4px_24px_rgba(19,27,46,0.04)] hover:shadow-md transition-shadow group">
+<h3 class="font-headline text-2xl font-bold text-primary mb-4 pr-8 relative">
+                        How much time per week?
+                        <span class="material-symbols-outlined absolute top-1 right-0 text-outline group-hover:text-primary transition-colors">add</span>
+</h3>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        Aim for 2–3 hours including practice. Consistency beats bingeing.
+                    </p>
+</div>
+<!-- Item 7 -->
+<div class="bg-surface-container-high rounded-xl p-8 border border-outline-variant/15 group">
+<h3 class="font-headline text-2xl font-bold text-primary mb-4 pr-8 relative">
+                        Will you tell me exactly how to plant in my city?
+                        <span class="material-symbols-outlined absolute top-1 right-0 text-outline group-hover:text-primary transition-colors">add</span>
+</h3>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        No tool can replace local wisdom. CovoLab gives frameworks and repeatable practices; you bring context.
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto bg-[#f2f3ff] dark:bg-[#131b2e] tonal-shift-top flat no-shadows">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 border-t border-[#dae2fd]/20 max-w-screen-2xl mx-auto pt-8">
+<div class="mb-6 md:mb-0">
+<span class="text-lg font-bold text-[#2a14b4] font-headline">CovoLab</span>
+<p class="font-['Inter'] text-sm text-[#131b2e]/60 dark:text-[#faf8ff]/60 mt-2">© 2024 CovoLab. All rights reserved. Building the future of church planting.</p>
+</div>
+<div class="flex flex-wrap justify-center md:justify-end gap-6">
+<a class="font-['Inter'] text-sm text-[#131b2e]/60 hover:text-[#2a14b4] underline decoration-[#006a61] underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-sm text-[#131b2e]/60 hover:text-[#2a14b4] underline decoration-[#006a61] underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Terms of Service</a>
+<a class="font-['Inter'] text-sm text-[#131b2e]/60 hover:text-[#2a14b4] underline decoration-[#006a61] underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Cookie Policy</a>
+<a class="font-['Inter'] text-sm text-[#131b2e]/60 hover:text-[#2a14b4] underline decoration-[#006a61] underline-offset-4 opacity-80 hover:opacity-100 transition-opacity" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+</body></html>
